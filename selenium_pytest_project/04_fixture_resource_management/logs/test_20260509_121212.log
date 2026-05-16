@@ -1,0 +1,9 @@
+2026-05-09 12:12:12 [INFO] conftest.py:34 - 启动浏览器
+2026-05-09 12:12:13 [INFO] test_baidu_map_route.py:26 - 打开百度地图首页
+2026-05-09 12:12:18 [INFO] test_baidu_map_route.py:30 - 点击路线按钮
+2026-05-09 12:12:20 [INFO] test_baidu_map_route.py:34 - 选择出行方式：驾车
+2026-05-09 12:12:20 [INFO] test_baidu_map_route.py:37 - 输入起点：丽江
+2026-05-09 12:12:21 [INFO] test_baidu_map_route.py:41 - 输入终点：大理
+2026-05-09 12:12:22 [INFO] test_baidu_map_route.py:45 - 点击搜索按钮
+2026-05-09 12:12:22 [INFO] test_baidu_map_route.py:48 - 等待路线规划结果
+2026-05-09 12:12:29 [INFO] conftest.py:39 - 关闭浏览器

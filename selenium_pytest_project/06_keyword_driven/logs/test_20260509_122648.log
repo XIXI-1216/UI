@@ -1,0 +1,39 @@
+2026-05-09 12:26:48 [INFO] conftest.py:34 - 启动浏览器
+2026-05-09 12:26:49 [INFO] test_baidu_map_route.py:25 - ================================================================================
+2026-05-09 12:26:49 [INFO] test_baidu_map_route.py:26 - 开始执行测试用例：TC_MAP_ROUTE_001 - 百度地图驾车路线规划：丽江到大理
+2026-05-09 12:26:49 [INFO] baidu_map_keywords.py:27 - 打开百度地图首页
+2026-05-09 12:26:54 [INFO] baidu_map_keywords.py:61 - 点击路线按钮
+2026-05-09 12:26:56 [INFO] baidu_map_keywords.py:73 - 选择出行方式：驾车
+2026-05-09 12:26:56 [INFO] baidu_map_keywords.py:87 - 输入起点：丽江
+2026-05-09 12:26:56 [INFO] baidu_map_keywords.py:104 - 输入终点：大理
+2026-05-09 12:26:56 [INFO] baidu_map_keywords.py:123 - 点击搜索按钮
+2026-05-09 12:26:56 [INFO] baidu_map_keywords.py:139 - 等待路线规划结果加载
+2026-05-09 12:27:03 [INFO] baidu_map_keywords.py:147 - 路线规划结果已显示
+2026-05-09 12:27:03 [INFO] baidu_map_keywords.py:159 - 保存截图：G:\大三下\软件测试\实训3-1\selenium_pytest_project\selenium_pytest_project\06_keyword_driven\screenshots\TC_MAP_ROUTE_001_20260509_122703.png
+2026-05-09 12:27:03 [INFO] conftest.py:39 - 关闭浏览器
+2026-05-09 12:27:05 [INFO] conftest.py:34 - 启动浏览器
+2026-05-09 12:27:06 [INFO] test_baidu_map_route.py:25 - ================================================================================
+2026-05-09 12:27:06 [INFO] test_baidu_map_route.py:26 - 开始执行测试用例：TC_MAP_ROUTE_002 - 百度地图驾车路线规划：广州塔到广州南站
+2026-05-09 12:27:06 [INFO] baidu_map_keywords.py:27 - 打开百度地图首页
+2026-05-09 12:27:11 [INFO] baidu_map_keywords.py:61 - 点击路线按钮
+2026-05-09 12:27:13 [INFO] baidu_map_keywords.py:73 - 选择出行方式：驾车
+2026-05-09 12:27:13 [INFO] baidu_map_keywords.py:87 - 输入起点：广州塔
+2026-05-09 12:27:13 [INFO] baidu_map_keywords.py:104 - 输入终点：广州南站
+2026-05-09 12:27:13 [INFO] baidu_map_keywords.py:123 - 点击搜索按钮
+2026-05-09 12:27:13 [INFO] baidu_map_keywords.py:139 - 等待路线规划结果加载
+2026-05-09 12:27:19 [INFO] baidu_map_keywords.py:147 - 路线规划结果已显示
+2026-05-09 12:27:19 [INFO] baidu_map_keywords.py:159 - 保存截图：G:\大三下\软件测试\实训3-1\selenium_pytest_project\selenium_pytest_project\06_keyword_driven\screenshots\TC_MAP_ROUTE_002_20260509_122719.png
+2026-05-09 12:27:19 [INFO] conftest.py:39 - 关闭浏览器
+2026-05-09 12:27:22 [INFO] conftest.py:34 - 启动浏览器
+2026-05-09 12:27:23 [INFO] test_baidu_map_route.py:25 - ================================================================================
+2026-05-09 12:27:23 [INFO] test_baidu_map_route.py:26 - 开始执行测试用例：TC_MAP_ROUTE_003 - 百度地图公交路线规划：广州新华学院到夏港
+2026-05-09 12:27:23 [INFO] baidu_map_keywords.py:27 - 打开百度地图首页
+2026-05-09 12:27:27 [INFO] baidu_map_keywords.py:61 - 点击路线按钮
+2026-05-09 12:27:29 [INFO] baidu_map_keywords.py:73 - 选择出行方式：公交
+2026-05-09 12:27:29 [INFO] baidu_map_keywords.py:87 - 输入起点：广州新华学院(东莞校区)
+2026-05-09 12:27:29 [INFO] baidu_map_keywords.py:104 - 输入终点：夏港
+2026-05-09 12:27:29 [INFO] baidu_map_keywords.py:123 - 点击搜索按钮
+2026-05-09 12:27:29 [INFO] baidu_map_keywords.py:139 - 等待路线规划结果加载
+2026-05-09 12:29:00 [ERROR] baidu_map_keywords.py:154 - 超时未发现路线结果关键字：['公里', '小时', '分钟', '方案', '票价']
+2026-05-09 12:29:00 [INFO] baidu_map_keywords.py:159 - 保存截图：G:\大三下\软件测试\实训3-1\selenium_pytest_project\selenium_pytest_project\06_keyword_driven\screenshots\TC_MAP_ROUTE_003_20260509_122900.png
+2026-05-09 12:29:00 [INFO] conftest.py:39 - 关闭浏览器

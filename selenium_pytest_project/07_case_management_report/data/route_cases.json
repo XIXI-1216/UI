@@ -1,0 +1,26 @@
+[
+  {
+    "case_id": "TC_MAP_ROUTE_001",
+    "case_name": "百度地图驾车路线规划：丽江到大理",
+    "mode": "驾车",
+    "start": "丽江",
+    "end": "大理",
+    "expected_keywords": ["公里", "小时", "分钟", "方案"]
+  },
+  {
+    "case_id": "TC_MAP_ROUTE_002",
+    "case_name": "百度地图驾车路线规划：广州塔到广州南站",
+    "mode": "驾车",
+    "start": "广州塔",
+    "end": "广州南站",
+    "expected_keywords": ["公里", "小时", "分钟", "方案"]
+  },
+  {
+    "case_id": "TC_MAP_ROUTE_003",
+    "case_name": "百度地图公交路线规划：广州新华学院到夏港",
+    "mode": "公交",
+    "start": "广州新华学院(东莞校区)",
+    "end": "夏港",
+    "expected_keywords": ["公里", "小时", "分钟", "方案", "票价"]
+  }
+]

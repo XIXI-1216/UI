@@ -1,0 +1,9 @@
+2026-05-09 11:13:32 [INFO] run_refactor.py:32 - 打开百度地图首页
+2026-05-09 11:13:37 [INFO] run_refactor.py:36 - 点击路线按钮
+2026-05-09 11:13:39 [INFO] run_refactor.py:40 - 选择出行方式：驾车
+2026-05-09 11:13:39 [INFO] run_refactor.py:43 - 输入起点：丽江
+2026-05-09 11:13:40 [INFO] run_refactor.py:47 - 输入终点：大理
+2026-05-09 11:13:41 [INFO] run_refactor.py:51 - 点击搜索按钮
+2026-05-09 11:13:41 [INFO] run_refactor.py:54 - 等待路线规划结果加载
+2026-05-09 11:13:47 [INFO] run_refactor.py:64 - 测试通过：成功显示路线规划结果
+2026-05-09 11:13:49 [INFO] run_refactor.py:75 - 浏览器已关闭

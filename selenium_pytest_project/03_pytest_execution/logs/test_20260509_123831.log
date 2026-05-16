@@ -1,0 +1,14 @@
+2026-05-09 12:38:32 [INFO] test_baidu_map_route.py:62 - ================================================================================
+2026-05-09 12:38:32 [INFO] test_baidu_map_route.py:63 - 开始执行测试用例：百度地图路线规划测试
+2026-05-09 12:38:32 [INFO] test_baidu_map_route.py:64 - 当前阶段：03_pytest_execution，Pytest 接管测试执行
+2026-05-09 12:38:32 [INFO] test_baidu_map_route.py:66 - 打开百度地图首页
+2026-05-09 12:38:35 [INFO] test_baidu_map_route.py:70 - 点击路线按钮
+2026-05-09 12:38:37 [INFO] test_baidu_map_route.py:74 - 选择出行方式：驾车
+2026-05-09 12:38:37 [INFO] test_baidu_map_route.py:77 - 输入起点：丽江
+2026-05-09 12:38:38 [INFO] test_baidu_map_route.py:81 - 输入终点：大理
+2026-05-09 12:38:40 [INFO] test_baidu_map_route.py:85 - 点击搜索按钮
+2026-05-09 12:38:40 [INFO] test_baidu_map_route.py:88 - 等待路线规划结果，预期关键字：['公里', '小时', '分钟', '方案']
+2026-05-09 12:38:46 [INFO] test_baidu_map_route.py:95 - 测试步骤执行完成：页面已出现路线规划结果
+2026-05-09 12:38:46 [INFO] test_baidu_map_route.py:96 - 成功截图已保存：G:\大三下\软件测试\实训3-1\selenium_pytest_project\selenium_pytest_project\03_pytest_execution\screenshots\baidu_map_route_pytest_success_20260509_123846.png
+2026-05-09 12:38:48 [INFO] test_baidu_map_route.py:116 - 浏览器已关闭
+2026-05-09 12:38:48 [INFO] test_baidu_map_route.py:117 - ================================================================================
